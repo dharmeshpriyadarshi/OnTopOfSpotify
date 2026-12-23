@@ -20,3 +20,6 @@ logs/
 *.sqlite3
 # Local BLOB Storage
 uploads/
+
+# Testing
+.pytest_cache/
